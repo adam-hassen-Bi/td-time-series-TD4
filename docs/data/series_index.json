@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-11-30T18:15:42Z",
+  "generated_at": "2026-12-07T18:20:49Z",
   "series": [
     {
       "id": "le-mans-co2",
       "place": "Le Mans",
       "label": "CO₂",
       "unit": "ppm",
-      "trend_slope_per_day": 0.1768,
-      "recent_slope_per_day": -0.023,
-      "trend_r2": 0.375,
-      "generated_at": "2026-11-30T18:15:42Z",
+      "trend_slope_per_day": 0.1943,
+      "recent_slope_per_day": 0.2961,
+      "trend_r2": 0.409,
+      "generated_at": "2026-12-07T18:20:49Z",
       "file": "data/series_analysis.json",
-      "last_value": 453.25,
-      "last_date": "2026-11-29",
-      "first_date": "2026-09-01"
+      "last_value": 461.38,
+      "last_date": "2026-12-06",
+      "first_date": "2026-09-08"
     },
     {
       "id": "tunis-co2",
       "place": "Tunis",
       "label": "CO₂",
       "unit": "ppm",
-      "trend_slope_per_day": 0.1334,
-      "recent_slope_per_day": -0.0601,
-      "trend_r2": 0.184,
-      "generated_at": "2026-11-30T18:15:42Z",
+      "trend_slope_per_day": 0.129,
+      "recent_slope_per_day": -0.299,
+      "trend_r2": 0.179,
+      "generated_at": "2026-12-07T18:20:49Z",
       "file": "data/series_analysis_tunis-co2.json",
-      "last_value": 451.33,
-      "last_date": "2026-11-29",
-      "first_date": "2026-09-01"
+      "last_value": 457.75,
+      "last_date": "2026-12-06",
+      "first_date": "2026-09-08"
     },
     {
       "id": "le-mans-pm2_5",
       "place": "Le Mans",
       "label": "PM2.5",
       "unit": "µg/m³",
-      "trend_slope_per_day": 0.0692,
-      "recent_slope_per_day": -0.201,
-      "trend_r2": 0.213,
-      "generated_at": "2026-11-30T18:15:42Z",
+      "trend_slope_per_day": 0.0883,
+      "recent_slope_per_day": 0.2222,
+      "trend_r2": 0.282,
+      "generated_at": "2026-12-07T18:20:49Z",
       "file": "data/series_analysis_le-mans-pm2_5.json",
-      "last_value": 7.15,
-      "last_date": "2026-11-29",
-      "first_date": "2026-09-01"
+      "last_value": 17.15,
+      "last_date": "2026-12-06",
+      "first_date": "2026-09-08"
     }
   ]
 }

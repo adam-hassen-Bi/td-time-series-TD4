@@ -1,26 +1,26 @@
 {
-  "fetched_at": "2026-11-30T18:15:42Z",
+  "fetched_at": "2026-12-07T18:20:48Z",
   "series": {
     "le-mans-co2": {
       "ok": true,
       "days": 90,
       "incomplete_days": 0,
-      "first_date": "2026-09-01",
-      "last_date": "2026-11-29"
+      "first_date": "2026-09-08",
+      "last_date": "2026-12-06"
     },
     "tunis-co2": {
       "ok": true,
       "days": 90,
       "incomplete_days": 0,
-      "first_date": "2026-09-01",
-      "last_date": "2026-11-29"
+      "first_date": "2026-09-08",
+      "last_date": "2026-12-06"
     },
     "le-mans-pm2_5": {
       "ok": true,
       "days": 90,
       "incomplete_days": 0,
-      "first_date": "2026-09-01",
-      "last_date": "2026-11-29"
+      "first_date": "2026-09-08",
+      "last_date": "2026-12-06"
     }
   }
 }
